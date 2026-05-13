@@ -24,7 +24,7 @@ class _LoginSState extends State<LoginS> {
   }
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Log In")),
+      appBar: AppBar(title: Text("Log In Now")),
       body: Padding(padding: EdgeInsets.all(24),child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
       ),),
